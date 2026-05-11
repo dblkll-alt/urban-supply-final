@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Supply Shop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<nav>
+    <h2>URBAN SUPPLY</h2>
+
+    <div>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="#contact">Contact</a>
+        <a href="cart.html" class="cart-link">Cart <span id="cart-count">0</span></a>
+    </div>
+</nav>
+
+<section class="products">
+
+    <h2>Shop Collection</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="2026-05-11 16.59.01.jpg">
+            <h3>Boots</h3>
+            <p>$180</p>
+            <button onclick="addToCart('Boots', 180, this)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="2026-05-11 16.58.48.jpg">
+            <h3>Bootcut Pants</h3>
+            <p>$120</p>
+            <button onclick="addToCart('Bootcut Pants', 120, this)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="2026-05-11 16.58.42.jpg">
+            <h3>Leather Jacket</h3>
+            <p>$240</p>
+            <button onclick="addToCart('Leather Jacket', 240, this)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="2026-05-11 16.58.51.jpg">
+            <h3>Henley</h3>
+            <p>$65</p>
+            <button onclick="addToCart('Henley', 65, this)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="2026-05-11 16.58.55.jpg">
+            <h3>Zip Hoodie</h3>
+            <p>$95</p>
+            <button onclick="addToCart('Zip Hoodie', 95, this)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="2026-05-11 16.58.58.jpg">
+            <h3>Baggy Jeans</h3>
+            <p>$140</p>
+            <button onclick="addToCart('Baggy Jeans', 140, this)">Add to Cart</button>
+        </div>
+
+    </div>
+
+</section>
+
+<footer id="contact">
+    <p>© 2026 Urban Supply. All rights reserved.</p>
+
+    <div>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Email</a>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Supply Cart</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>URBAN SUPPLY</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="#contact">Contact</a>
+            <a href="cart.html" class="cart-link">
+                Cart <span id="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <section class="cart-page">
+        <h1>Your Cart</h1>
+
+        <div id="cart-items"></div>
+
+        <h2 id="cart-total">Total: $0</h2>
+
+        <div class="cart-actions">
+            <button onclick="checkout()">Pay Now</button>
+            <button onclick="clearCart()">Clear Cart</button>
+        </div>
+
+        <p id="order-message"></p>
+    </section>
+
+    <footer id="contact">
+        <p>© 2026 Urban Supply. All rights reserved.</p>
+
+        <div>
+            <a href="#">Instagram</a>
+            <a href="#">TikTok</a>
+            <a href="#">Email</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
